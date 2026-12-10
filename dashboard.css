@@ -1,0 +1,159 @@
+/* Dashboard styles - loads AFTER style.css so it reuses the login theme
+   (same background photo, Poppins font, glass blur, white pill buttons). */
+
+/* Undo the login page's "center everything" body so the dashboard can scroll normally */
+body.dashboard-page {
+  display: block;
+  align-items: initial;
+  justify-content: initial;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+body.dashboard-page .page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body.dashboard-page main {
+  flex: 1;
+}
+
+/* Same glass look as the login .wrapper */
+.glass {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  border-radius: 16px;
+}
+
+/* Navbar */
+.dash-navbar {
+  background-color: transparent;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.dash-navbar .navbar-brand {
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+}
+
+.dash-navbar .nav-link {
+  color: #fff;
+  font-size: 15px;
+}
+
+.dash-navbar .nav-link:hover,
+.dash-navbar .nav-link.active {
+  text-decoration: underline;
+  color: #fff;
+}
+
+/* Hero */
+.hero-box {
+  padding: 40px 30px;
+  margin: 40px 0 30px;
+  text-align: center;
+}
+
+.hero-box h1 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.hero-box p {
+  font-size: 16px;
+  margin: 10px 0 25px;
+}
+
+/* White pill button (same as the Login button), still using Bootstrap's btn btn-primary */
+.btn.btn-pill {
+  background: #fff;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  height: 45px;
+  padding: 0 40px;
+}
+
+.btn.btn-pill:hover,
+.btn.btn-pill:focus {
+  background: #e9e9e9;
+  color: #333;
+}
+
+/* Cards */
+.dash-card {
+  padding: 5px;
+  transition: transform 0.2s ease;
+}
+
+.dash-card:hover {
+  transform: translateY(-5px);
+}
+
+.dash-card .card-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.dash-card .card-title i {
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.dash-card .sub {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.dash-card ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.dash-card li {
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dash-card li:last-child {
+  border-bottom: none;
+}
+
+/* Footer */
+.dash-footer {
+  margin-top: 40px;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  background-color: transparent;
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.section-text {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.section-text h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.section-text p {
+  font-size: 14px;
+}
