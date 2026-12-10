@@ -17,24 +17,33 @@
   <div class="page">
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark dash-navbar">
-      <div class="container">
-        <a class="navbar-brand" href="dashboard.html">ClassPoint</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navMenu" aria-controls="navMenu"
-                aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navMenu">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link active" href="dashboard.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-            <li class="nav-item"><a class="nav-link" href="index.html"><i class='bx bx-log-out'></i> Logout</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+     <nav class="navbar navbar-expand-lg navbar-dark px-3 py-3 site-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="dashboard.html">ClassPoint</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto text-center text-lg-start pt-3 pt-lg-0 gap-2 gap-lg-3">
+        <li class="nav-item">
+          <a class="nav-link active text-decoration-none" href="dashboard.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-decoration-none" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-decoration-none" href="#contact">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-decoration-none d-inline-flex align-items-center justify-content-center gap-1" href="index.html">
+            <span>&#x21AA;</span> Logout
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
     <main class="container">
 
@@ -98,22 +107,41 @@
       </section>
 
       <!-- Anchors for the navbar links -->
-      <section id="about" class="section-text pt-5">
-        <h2>About ClassPoint</h2>
-        <p>ClassPoint is a student portal that keeps your academic records in one simple dashboard.</p>
-      </section>
-
-      <section id="contact" class="section-text">
-        <h2>Contact</h2>
-        <p>Email: support@classpoint.example</p>
-      </section>
+      
 
     </main>
 
     <!-- Footer -->
-    <footer class="dash-footer">
-      &copy; 2026 Scuba: Arbolente & Diaz &middot; ClassPoint Student Portal
-    </footer>
+    <footer class="site-footer mt-5 pt-4 pb-3 text-white">
+  <div class="container">
+    <div class="row gy-4 text-center text-md-start align-items-start">
+      <!-- About Column -->
+      <div class="col-12 col-md-7" id="about">
+        <h5 class="fw-bold mb-2">About ClassPoint</h5>
+        <p class="small text-white-50 mb-0">
+          ClassPoint is a student portal that keeps your academic records, class schedules, and announcements in one simple dashboard.
+        </p>
+      </div>
+
+      <!-- Contact Column -->
+      <div class="col-12 col-md-5 text-md-end" id="contact">
+        <h5 class="fw-bold mb-2">Contact Us</h5>
+        <p class="small text-white-50 mb-1">
+          Email: <a href="mailto:support@classpoint.example" class="text-white text-decoration-none">support@classpoint.example</a>
+        </p>
+        <p class="small text-white-50 mb-0">
+          Student Help Desk &middot; Mon–Fri, 8:00 AM – 5:00 PM
+        </p>
+      </div>
+    </div>
+
+    <hr class="border-light opacity-25 my-3">
+
+    <div class="text-center small text-white-50">
+      &copy; 2026 Scuba: Arbolente &amp; Diaz &middot; ClassPoint Student Portal
+    </div>
+  </div>
+</footer>
 
   </div>
 
